@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Men's Collection - FashionStore</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .banner {
+      background: url("https://images.unsplash.com/photo-1521572163474-6864f9cf17ab") center/cover no-repeat;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    }
+    .banner h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+    .product-card img {
+      height: 300px;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+    .product-card:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">FashionStore</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="kids.html">Men</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Women</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Kids</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- BANNER -->
+<div class="banner">
+  <h1>Men's Collection</h1>
+</div>
+
+<!-- FILTERS -->
+<div class="container py-4">
+  <h3 class="mb-3">Filter by Category</h3>
+  <div class="d-flex flex-wrap gap-2">
+    <button class="btn btn-outline-dark">T-Shirts</button>
+    <button class="btn btn-outline-dark">Shirts</button>
+    <button class="btn btn-outline-dark">Jeans</button>
+    <button class="btn btn-outline-dark">Jackets</button>
+    <button class="btn btn-outline-dark">Hoodies</button>
+    <button class="btn btn-outline-dark">Shoes</button>
+  </div>
+</div>
+
+<!-- PRODUCTS GRID -->
+<div class="container py-4">
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://www.jockey.in/cdn/shop/files/MZ04_VETVR_0101_S125_JKY_1.webp?v=1744970052&width=560" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Casual Men's Shirt</h6>
+          <p class="text-muted">$29.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/633657/68/mod01/fnd/IND/fmt/png/Wardrobe-Essentials-Men's-Insulated-Hooded-Jacket" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Winter Jacket</h6>
+          <p class="text-muted">$49.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://sp.yimg.com/ib/th?id=OPAC.PMbMYWVhS3%2faEQ474C474&o=5&pid=21.1&w=160&h=105" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Black Denim Jeans</h6>
+          <p class="text-muted">$34.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://img.tatacliq.com/images/i27//437Wx649H/MP000000028443930_437Wx649H_202509221738131.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>White Sneakers</h6>
+          <p class="text-muted">$39.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://sp.yimg.com/ib/th?id=OPAC.hwDbL2fCMxTJJg474C474&o=5&pid=21.1&w=160&h=105" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Men’s Hoodie</h6>
+          <p class="text-muted">$27.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://sp.yimg.com/ib/th?id=OPAC.N7w9u%2bznhjfo1g474C474&o=5&pid=21.1&w=174&h=174" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Long Coat</h6>
+          <p class="text-muted">$500.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://up.yimg.com/ib/th/id/OIP.kOUviAH5gFt2CEVzorioeAHaJ4?pid=Api&rs=1&c=1&qlt=95&w=85&h=113" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Formal Shirt</h6>
+          <p class="text-muted">$24.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://up.yimg.com/ib/th/id/OIP.-KNfdKVfbLxF4cpFPkhi8AHaI4?pid=Api&rs=1&c=1&qlt=95&w=89&h=106" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Brown Leather Jacket</h6>
+          <p class="text-muted">$69.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light text-center py-3 mt-4">
+  © 2025 FashionStore — Men's Collection
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

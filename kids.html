@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kids Collection - FashionStore</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .banner {
+      background: url("https://images.unsplash.com/photo-1523381210434-271e8be1f52b") center/cover no-repeat;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    }
+    .banner h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+    .product-card img {
+      height: 260px;
+      object-fit: cover;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .product-card:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">FashionStore</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        
+        <li class="nav-item"><a class="nav-link" href="mens.html">Men</a></li>
+        <li class="nav-item"><a class="nav-link" href="kids.html">kids</a></li>
+        <li class="nav-item"><a class="nav-link" href="">woman</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+        <li class="nav-item"><a class="nav-link btn btn-light px-3 py-1 ms-2" href="#">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- BANNER -->
+<div class="banner">
+  <h1>Kids Collection</h1>
+</div>
+
+<!-- FILTER SECTION -->
+<div class="container py-4">
+  <h3 class="mb-3">Shop by Category</h3>
+  <div class="d-flex flex-wrap gap-2">
+    <button class="btn btn-outline-dark">T-Shirts</button>
+    <button class="btn btn-outline-dark">Shorts</button>
+    <button class="btn btn-outline-dark">Dresses</button>
+    <button class="btn btn-outline-dark">Winter Wear</button>
+    <button class="btn btn-outline-dark">Shoes</button>
+  </div>
+</div>
+
+<!-- PRODUCT GRID -->
+<div class="container py-4">
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Kids Hoodie</h6>
+          <p class="text-muted">$19.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1520975918318-3d4a7c500d07" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Winter Jacket Kids</h6>
+          <p class="text-muted">$24.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1523380690371-3f3e537f92a3" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Kids Summer Dress</h6>
+          <p class="text-muted">$17.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Kids Sneakers</h6>
+          <p class="text-muted">$22.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Printed Kids T-Shirt</h6>
+          <p class="text-muted">$14.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1520975918318-3d4a7c500d07" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Kids Long Coat</h6>
+          <p class="text-muted">$29.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1523380690371-3f3e537f92a3" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Kids Shorts</h6>
+          <p class="text-muted">$12.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1523380690371-3f3e537f92a3" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Kids Daily Wear Set</h6>
+          <p class="text-muted">$21.99</p>
+          <a href="product.html" class="btn btn-dark btn-sm">View Details</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light text-center py-3">
+  © 2025 FashionStore — Kids Collection
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
